@@ -17,8 +17,8 @@ export class InactivityService {
 //   private readonly proactiveRefreshDelayMs = 45 * 1000;
 
   // Production configuration
-  private readonly inactivityLimitMs = 10 * 60 * 1000;
-  private readonly proactiveRefreshDelayMs = 8 * 60 * 1000;
+  private readonly inactivityLimitMs = 15 * 60 * 1000;
+  private readonly proactiveRefreshDelayMs = 13 * 60 * 1000;
 
   private activitySubscription?: Subscription;
   private refreshSubscription?: Subscription;
